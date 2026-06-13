@@ -21,7 +21,7 @@ ServiceNow-style incident workflows.
 | Data engineering | **SQL** | `sql/schema.sql`, `sql/analysis.sql` (joins, CASE, window fns) |
 | EDA & analytics | **Python / pandas** | `src/analysis.py`, `figures/` |
 | Predictive modelling | **scikit-learn** | SLA-breach risk classifier |
-| Visualisation | **Power BI / Tableau** | `dashboards/` |
+| Visualisation | **Power BI / Tableau** | `dashboards/screenshot.png` |
 | Storytelling | Recommendations | `docs/RECOMMENDATIONS.md` |
 
 ## The data
