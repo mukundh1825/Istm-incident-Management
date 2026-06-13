@@ -11,7 +11,7 @@ ServiceNow-style incident workflows.
 
 **🔗 Live dashboard:** https://public.tableau.com/app/profile/mukundh.anandh/viz/analysis_17813021291800/analytics?publish=yes
 
-![dashboard](dashboards/screenshot.png)
+dashboards/screenshot.png
 ---
 
 ## What this demonstrates
