@@ -10,8 +10,7 @@ domain I know first-hand — IT service desk operations, SLA management, and
 ServiceNow-style incident workflows.
 
 **🔗 Live dashboard:** https://public.tableau.com/app/profile/mukundh.anandh/viz/analysis_17813021291800/analytics?publish=yes
-
-dashboards/screenshot.png
+![dashboard](dashboards/screenshot.png)
 ---
 
 ## What this demonstrates
